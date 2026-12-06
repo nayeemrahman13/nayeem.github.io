@@ -6,6 +6,6 @@ An interactive Instax-camera portfolio at [nayeem.nyc](https://nayeem.nyc), buil
 
 - `npm run dev` starts the development server.
 - `npm run lint` checks the code with ESLint.
-- `npm run build` builds the site into the committed `docs/` directory.
+- `npm run build` builds the site into `dist/`.
 
-Commit regenerated `docs/` output with site changes. The GitHub Pages workflow in `.github/workflows/deploy.yml` builds and deploys `docs/` on pushes to `master`.
+The GitHub Pages workflow in `.github/workflows/deploy.yml` runs lint, Knip, and `npm run build`, then deploys `dist/` on pushes to `master`.
