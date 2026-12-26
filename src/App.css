@@ -63,6 +63,7 @@
 
 .camera-anchor {
   position: relative;
+  z-index: 5;
   width: min(92vw, calc(66svh * 68 / 74), 34rem);
 }
 

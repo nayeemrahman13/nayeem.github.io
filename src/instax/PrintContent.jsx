@@ -27,14 +27,19 @@ function Work() {
   );
 }
 
-// Placeholder prints until the real photos are in.
 function Photos() {
   return (
     <ul className="print-photos" role="list">
       {photos.map((photo) => (
         <li key={photo.place}>
           <figure className="mini-print">
-            <div className={`mini-print-image tone-${photo.tone}`} aria-hidden="true" />
+            <img
+              className="mini-print-image"
+              src={photo.src}
+              alt={photo.alt}
+              loading="lazy"
+              decoding="async"
+            />
             <figcaption>{photo.place}</figcaption>
           </figure>
           <p>{photo.description}</p>

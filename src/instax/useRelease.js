@@ -28,6 +28,7 @@ function smoothstep(from, to, value) {
 export function useRelease({ enabled, reduceMotion, resetKey, slot, progressRef, onReturnFocus }) {
   const anchorRef = useRef(null);
   const cameraRef = useRef(null);
+  const deskRef = useRef(null);
   const printRef = useRef(null);
   const scrollRef = useRef(null);
   const developRef = useRef(null);
@@ -45,6 +46,8 @@ export function useRelease({ enabled, reduceMotion, resetKey, slot, progressRef,
 
     const p = enabled ? clamp01(progressRef.current) : 0;
     if (!print) {
+      if (anchor.parentElement) anchor.parentElement.dataset.printOut = 'false';
+      if (deskRef.current) deskRef.current.inert = false;
       camera.inert = false;
       camera.dataset.away = 'false';
       camera.style.transform = '';
@@ -60,7 +63,9 @@ export function useRelease({ enabled, reduceMotion, resetKey, slot, progressRef,
       wasOut &&
       (print.contains(document.activeElement) || document.activeElement === document.body);
     print.dataset.out = String(out);
+    if (anchor.parentElement) anchor.parentElement.dataset.printOut = String(out);
     camera.dataset.away = String(out);
+    if (deskRef.current) deskRef.current.inert = out;
     camera.inert = out;
     if (focusInCamera) {
       scrollRef.current?.focus({ preventScroll: true });
@@ -171,5 +176,5 @@ export function useRelease({ enabled, reduceMotion, resetKey, slot, progressRef,
     };
   }, [enabled, progressRef, reduceMotion, update]);
 
-  return { anchorRef, cameraRef, printRef, scrollRef, developRef, schedule };
+  return { anchorRef, cameraRef, deskRef, printRef, scrollRef, developRef, schedule };
 }

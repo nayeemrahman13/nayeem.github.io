@@ -58,20 +58,7 @@ const ICONS = {
       <circle cx="10" cy="8.3" r="2" />
     </svg>
   ),
-  wave: (
-    <svg
-      className="project-icon"
-      viewBox="0 0 20 20"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.75"
-      strokeLinecap="round"
-      aria-hidden="true"
-    >
-      <path d="M3.5 10v0M6.75 6.75v6.5M10 3.75v12.5M13.25 7.5v5M16.5 9v2" />
-    </svg>
-  ),
-  reflect: (
+  kondo: (
     <svg
       className="project-icon"
       viewBox="0 0 20 20"
@@ -82,8 +69,40 @@ const ICONS = {
       strokeLinejoin="round"
       aria-hidden="true"
     >
-      <path d="M4.5 14.5 3 17l3.2-.8a7.2 7.2 0 1 0-1.7-1.7Z" />
-      <path d="M7.5 10h.01M10 10h.01M12.5 10h.01" strokeWidth="2.1" />
+      <path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h3.4l1.5 1.8h6.1A1.5 1.5 0 0 1 17 8.3v6.2a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 3 14.5Z" />
+      <path d="M7 11.1h6M7 13.6h3.6" />
+    </svg>
+  ),
+  honeycomb: (
+    <svg
+      className="project-icon"
+      viewBox="0 0 20 20"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.65"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M10 2.5 16.5 6.25v7.5L10 17.5l-6.5-3.75v-7.5Z" />
+      <path d="M10 6.5 13 8.25v3.5L10 13.5l-3-1.75v-3.5Z" />
+    </svg>
+  ),
+  banger: (
+    <svg
+      className="project-icon"
+      viewBox="0 0 20 20"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.65"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M8 14.25V5.5l8-1.75v8.75" />
+      <path d="M8 8.5l8-1.75" />
+      <circle cx="6.25" cy="14.25" r="1.75" />
+      <circle cx="14.25" cy="12.5" r="1.75" />
     </svg>
   ),
 };

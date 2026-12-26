@@ -3,6 +3,7 @@ import Lens from '../lens/Lens';
 import { STOPS, stopIndex } from '../lens/stops';
 import { useZoomRing } from '../lens/useZoomRing';
 import { MINI } from './body';
+import DeskFrames from './DeskFrames';
 import MiniBody from './MiniBody';
 import Print from './Print';
 import { usePrintGesture } from './usePrintGesture';
@@ -16,7 +17,7 @@ export default function InstaxCamera() {
   const returnFocus = useCallback(() => {
     ring.lensRef.current?.focus({ preventScroll: true });
   }, [ring.lensRef]);
-  const { anchorRef, cameraRef, printRef, scrollRef, developRef, schedule } = useRelease({
+  const { anchorRef, cameraRef, deskRef, printRef, scrollRef, developRef, schedule } = useRelease({
     enabled: hasPrint,
     reduceMotion,
     resetKey: activeStop.id,
@@ -111,6 +112,7 @@ export default function InstaxCamera() {
               </div>
             </div>
           </div>
+          <DeskFrames deskRef={deskRef} cameraAnchorRef={anchorRef} reduceMotion={reduceMotion} />
           <Print
             stop={activeStop}
             printRef={printRef}
