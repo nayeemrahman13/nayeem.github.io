@@ -87,7 +87,7 @@ export function usePrintGesture({ enabled, reduceMotion, scrollRef, progressRef,
     let touchY = null;
     let touchSlop = 0;
     const onTouchStart = (event) => {
-      if (event.touches.length !== 1 || event.target.closest('.lens')) {
+      if (event.touches.length !== 1 || event.target.closest('.lens, .desk-frame')) {
         touchY = null;
         return;
       }

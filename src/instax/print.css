@@ -25,7 +25,6 @@
 /* The print is always laid out at its full-screen size. useRelease scales
    it down from the top-left corner to sit in the camera's slot. */
 .print {
-  --hand: "Bradley Hand", "Segoe Print", "Marker Felt", "Comic Sans MS", cursive;
   position: absolute;
   z-index: 10;
   top: 0.75rem;
@@ -283,7 +282,11 @@
 }
 
 .mini-print-image {
+  width: 100%;
   aspect-ratio: 46 / 62;
+  object-fit: cover;
+  border-radius: 0.08rem;
+  background: #dedad2;
 }
 
 .mini-print figcaption {
@@ -292,18 +295,6 @@
   font-size: 0.8rem;
   text-align: center;
   color: var(--ink);
-}
-
-.tone-japan {
-  background: linear-gradient(165deg, #1c2740 0%, #9a3f12 100%);
-}
-
-.tone-southwest {
-  background: linear-gradient(160deg, #c4783a 0%, #3d2116 100%);
-}
-
-.tone-acadia {
-  background: linear-gradient(170deg, #1e3a32 0%, #8ba3b0 100%);
 }
 
 .print-email {

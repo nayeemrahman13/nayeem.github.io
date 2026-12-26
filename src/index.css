@@ -8,6 +8,7 @@
   --accent: #d0652b;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --engrave: "DIN Alternate", Bahnschrift, "DIN 2014", "Barlow", system-ui, sans-serif;
+  --hand: "Bradley Hand", "Segoe Print", "Marker Felt", "Comic Sans MS", cursive;
 
   font: 100%/1.5 system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   color: var(--paper);
